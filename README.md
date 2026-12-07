@@ -1,13 +1,13 @@
-# Selah — Pause. Reflect. Wonder.
+# Between the Beads — Pause. Reflect. Wonder.
 
 A mobile-first Catholic Rosary companion. No build step, API key, account or server required.
 
 ## Publish using GitHub Pages
 1. Unzip the downloaded package.
-2. Create a GitHub repository named `selah` (public for free GitHub Pages hosting).
+2. Create a GitHub repository named `between-the-beads` (public for free GitHub Pages hosting).
 3. Upload the files from this folder directly into the repository root, including the entire `artwork/` folder, `index.html`, `manifest.json`, `sw.js`, `icon.png`, `icon-192.png`, `apple-touch-icon.png`, and `.nojekyll` if available. Commit to `main`.
 4. Open repository Settings > Pages. Under Build and deployment, choose Deploy from a branch; select `main` and `/ (root)`, then Save.
-5. Once GitHub Pages publishes, open the URL displayed in Settings > Pages (normally `https://YOUR-USERNAME.github.io/selah/`).
+5. Once GitHub Pages publishes, open the URL displayed in Settings > Pages (normally `https://YOUR-USERNAME.github.io/between-the-beads/`).
 6. On iPhone, open that URL in Safari, tap Share, then Add to Home Screen.
 
 ## Features
